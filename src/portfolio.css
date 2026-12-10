@@ -995,4 +995,14 @@
 }
 @media (prefers-reduced-motion: reduce) {
   .project-card .project-image:hover img { transform: none; }
+
+/* Keep all five expertise areas balanced across screen sizes. */
+@media (min-width: 1001px) {
+  .services { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .service { padding-inline: 16px; }
+  .service h3 { font-size: 19px; }
+}
+@media (min-width: 701px) and (max-width: 1000px) {
+  .service:last-child { grid-column: 1 / -1; padding: 24px 0; border-right: 0; }
+}
 }
