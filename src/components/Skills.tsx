@@ -108,6 +108,15 @@ const Skills = () => {
           </p>
         </div>
 
+        <div className="max-w-3xl mx-auto mb-12 rounded-2xl border border-blue-400/30 bg-gradient-to-r from-blue-500/15 to-purple-500/15 p-6 text-center">
+          <h3 className="text-xl md:text-2xl font-bold text-white mb-2">
+            Customer Support Specialist
+          </h3>
+          <p className="text-slate-300">
+            Customer communication, client relations, and problem solving.
+          </p>
+        </div>
+
         <div className="grid lg:grid-cols-3 gap-8 mb-16">
           {skillCategories.map((category, categoryIndex) => (
             <div

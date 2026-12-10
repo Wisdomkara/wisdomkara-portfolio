@@ -4,6 +4,7 @@ import myImage from "../assets/wiz.jpeg";
 import { gsap } from "gsap";
 
 const roles = [
+  "Customer Support Specialist",
   "Software Developer",
   "React Specialist",
   "GoHighLevel Expert",
