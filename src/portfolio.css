@@ -462,6 +462,29 @@
   margin-top:10px;
   line-height:1.7
 }
+.experience-support {
+  display:grid;
+  grid-template-columns:180px 1fr;
+  gap:25px;
+  padding:28px 0;
+  border-top:1px solid var(--line)
+}
+.experience-support>span {
+  font:10px/1.5 monospace;
+  letter-spacing:.1em;
+  color:var(--orange)
+}
+.experience-support h3 { font-size:19px }
+.experience-support p {
+  max-width:650px;
+  margin-top:10px;
+  color:var(--muted);
+  font-size:12px;
+  line-height:1.7
+}
+@media(max-width:700px) {
+  .experience-support { grid-template-columns:1fr; gap:12px }
+}
 .site-footer {
   display:flex;
   align-items:center;
