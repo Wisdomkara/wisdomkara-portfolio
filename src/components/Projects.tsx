@@ -9,11 +9,36 @@ import {
   Activity,
   Zap,
   GraduationCap,
+  Briefcase,
 } from "lucide-react";
 
 /* ---------- COMPONENT ---------- */
 const Projects = () => {
   const projects = [
+    {
+      id: 8,
+      title: "Ledgings",
+      category: "EdTech",
+      description:
+        "A learning platform for primary and secondary students, with structured lessons, exam preparation, practice questions, and progress tracking.",
+      image: "/ledgings-logo.png",
+      icon: <GraduationCap className="h-8 w-8" />,
+      color: "from-blue-500 to-indigo-700",
+      github: "",
+      demo: "https://ledgings.com",
+    },
+    {
+      id: 9,
+      title: "Belfon",
+      category: "Career Platform",
+      description:
+        "An all-in-one career manager for verified opportunities, CV and document support, applications, and interview tracking.",
+      image: "/belfon-logo.jpg",
+      icon: <Briefcase className="h-8 w-8" />,
+      color: "from-violet-500 to-blue-600",
+      github: "",
+      demo: "https://belfon-consult.vercel.app",
+    },
     {
       id: 7,
       title: "Crea8",
